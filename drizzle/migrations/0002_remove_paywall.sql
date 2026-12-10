@@ -1,0 +1,1 @@
+CREATE OR REPLACE FUNCTION public.is_pro_user(_user_id UUID) RETURNS BOOLEAN LANGUAGE sql STABLE SECURITY DEFINER SET search_path = public AS $$ SELECT true $$;

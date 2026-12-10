@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796588279619,
+      "tag": "0000_create_ascend_schema",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796589169711,
+      "tag": "0001_restrict_achievements_to_authenticated",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796929841477,
+      "tag": "0002_remove_paywall",
+      "breakpoints": true
+    }
+  ]
+}
