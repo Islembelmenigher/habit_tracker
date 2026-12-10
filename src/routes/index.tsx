@@ -151,14 +151,14 @@ function LandingPage() {
       <section className="mx-auto max-w-6xl px-4 py-16 lg:px-8">
         <div className="mb-10 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div>
-            <h2 className="text-3xl font-bold">Simple, transparent PLN pricing</h2>
+            <h2 className="text-3xl font-bold">Choose a plan that fits your routine</h2>
             <p className="mt-2 text-muted-foreground">
-              Start free with core habit and task tracking. Upgrade when you want unlimited history
-              and deep analytics.
+              Start with the essentials for free. Move to Pro when you need unlimited planning,
+              longer-term history, and deeper progress reports.
             </p>
           </div>
           <Link to="/pricing" className="text-sm font-medium text-primary hover:underline">
-            Full feature breakdown →
+            Compare all features →
           </Link>
         </div>
 
