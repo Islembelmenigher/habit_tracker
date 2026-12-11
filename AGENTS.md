@@ -1,30 +1,23 @@
-<!-- LOVABLE:BEGIN -->
-> [!IMPORTANT]
-> This project is connected to [Lovable](https://lovable.dev). Avoid rewriting
-> published git history — force pushing, or rebasing/amending/squashing commits
-> that are already pushed — as it rewrites history on Lovable's side and the
-> user will likely lose their project history.
->
-> Commits you push to the connected branch sync back to Lovable and show up in
-> the editor, so keep the branch in a working state.
+# Repository Instructions
 
-## What Lovable manages
+## Project
 
-Rules outside this block are the project's own. Change the pieces below in
-Lovable, not by hand. With the [Lovable MCP](https://mcp.lovable.dev)
-connected, `send_message` asks Lovable to do it; otherwise ask the user to
-use the editor.
+ASCEND is a React, TypeScript, and TanStack Start productivity application backed by Supabase.
 
-- **Database.** Do not add or edit `supabase/migrations/` or `drizzle/`.
-  Ask Lovable to change the schema.
-- **Generated files.** Do not edit a file whose header says it is automatically
-  generated.
-- **AI gateway.** Keep model calls on Lovable's gateway, and keep
-  `LOVABLE_API_KEY` out of browser code.
-- **Connectors.** Lovable provides native connectors. `list_connectors` shows
-  which are enabled; `add_connector` only returns the dashboard link. When a
-  connector is enabled, calls go through the connector gateway and need
-  `LOVABLE_API_KEY`. When Lovable does not provide one, users can bring their
-  own key and store it in Secrets.
-- **Secrets.** Lovable manages them. Do not put secret values in the repo.
-<!-- LOVABLE:END -->
+## Development Guidelines
+
+- Use existing project conventions and shared components before adding new patterns.
+- Keep the UI accessible, responsive, and consistent with the existing design system.
+- Keep environment variables and secrets out of source control.
+- Never expose a Supabase service-role key or other server secret in browser code.
+- Do not manually edit generated files. Preserve and follow the project's generated route and database artifacts.
+- Use TanStack file-based routing under `src/routes/`; update the route tree only through the framework tooling.
+- Use TanStack React Query for server-state fetching and mutation cache updates.
+- Keep database migrations intentional and reviewed before they are applied.
+- Prefer focused changes and verify them with the relevant tests, lint checks, or production build.
+
+## Working with Git
+
+- Do not rewrite published Git history.
+- Keep commits focused and leave the main branch in a working state.
+- Never commit `.env` files or credentials.
